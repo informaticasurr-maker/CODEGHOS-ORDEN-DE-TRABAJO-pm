@@ -1,0 +1,6 @@
+{
+  "name": "ORDEN DE TRABAJO-pm | CODEGHOS",
+  "description": "Sitio web y plataforma interactiva de ORDEN DE TRABAJO-pm, software gratuito para la gestión integral y organizada de talleres de informática y electrónica desarrollado por CODEGHOS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
